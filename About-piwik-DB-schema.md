@@ -23,10 +23,10 @@ with: visit_last_action_time, visit_first_action_time
 Why log action: Action types, such as a specific URL or page title, are analyzed as well as visits. Such analysis can lead to an understanding of, for example, which pages are more relevant to visitors than others.
 -> this doesn’t relate to log_visit
 
-_idaction in log_action is linked to idaction_url OR idaction_name OR idaction_event_category OR idaction_event_action in log_link_visit_action depend on the type of the action: log_action.type=1 ~ 16:
-refer: https://developer.piwik.org/guides/persistence-and-the-mysql-backend
+_**idaction in log_action is linked to idaction_url OR idaction_name OR idaction_event_category OR idaction_event_action in log_link_visit_action depend on the type of the action: log_action.type=1 ~ 16:**
+**refer: https://developer.piwik.org/guides/persistence-and-the-mysql-backend**
 
-** Each action of a visit (which equivalents to 1 row in log_link_visit_action) can be broken down to several action types: name, url, etc. and link to many rows in log_action_
+**** Each action of a visit (which equivalents to 1 row in log_link_visit_action) can be broken down to several action types: name, url, etc. and link to many rows in log_action_**
 
 **log_link_visit_action:** 
 Visits also contain a list of actions, one for each action the visitor makes during the visit. Those are stored in the log_link_visit_action table.
