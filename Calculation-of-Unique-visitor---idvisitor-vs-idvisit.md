@@ -24,8 +24,10 @@ plugins/CoreHome/Tracker/VisitorRequestProcessor:: processRequestParams
 **=> core/Tracker/Settings::getConfigId**
 
 LogAggregator: queryVisitsByDimension -> getVisitsMetricFields
-=>  Metrics::INDEX_NB_UNIQ_VISITORS               => "count(distinct " . self::LOG_VISIT_TABLE . ".idvisitor)",
-            Metrics::INDEX_NB_UNIQ_FINGERPRINTS           => "count(distinct " . self::LOG_VISIT_TABLE . ".config_id)", 
+=>  
+Metrics::INDEX_NB_UNIQ_VISITORS               => "count(distinct " . self::LOG_VISIT_TABLE . ".idvisitor)",
+            
+Metrics::INDEX_NB_UNIQ_FINGERPRINTS           => "count(distinct " . self::LOG_VISIT_TABLE . ".config_id)", 
 
 
 
