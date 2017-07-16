@@ -29,6 +29,36 @@ Metrics::INDEX_NB_UNIQ_VISITORS               => "count(distinct " . self::LOG_V
             
 Metrics::INDEX_NB_UNIQ_FINGERPRINTS           => "count(distinct " . self::LOG_VISIT_TABLE . ".config_id)", 
 
+------
+
+Some query result
+
+`
+MariaDB [pw5]> select count(*) from piwik_log_visit;
++----------+
+| count(*) |
++----------+
+|   108620 |
++----------+
+1 row in set (0.04 sec)
+MariaDB [pw5]> select count(distinct(idvisitor)) from piwik_log_visit;
++----------------------------+
+| count(distinct(idvisitor)) |
++----------------------------+
+|                     107732 |
++----------------------------+
+1 row in set (0.08 sec)
+
+MariaDB [pw5]> select count(distinct(config_id)) from piwik_log_visit;
++----------------------------+
+| count(distinct(config_id)) |
++----------------------------+
+|                      64586 |
++----------------------------+
+1 row in set (0.06 sec)
+
+MariaDB [pw5]>
+`
 
 
 https://piwik.org/faq/general/faq_21418/
