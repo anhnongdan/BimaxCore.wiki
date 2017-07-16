@@ -21,7 +21,7 @@ with: visit_last_action_time, visit_first_action_time
 **log_action:** 1 record for each action type (may belongs to many visits (or visitors)) -> ‘actions’ is the definition that covers all other activity types: download, page view and outline (click on Download link (download link returns a file, and doesn’t open a new page), or click on external link). This include tracked events and when user search on your website search engine.
 -> this table only describe the action itself without regard to visitor and idsite.
 Why log action: Action types, such as a specific URL or page title, are analyzed as well as visits. Such analysis can lead to an understanding of, for example, which pages are more relevant to visitors than others.
--> this doesn’t relate to log_visit
+**How to calculate action metrics: see plugins/Action/Metrics::getActionMetrics**
 
 _**idaction in log_action is linked to idaction_url OR idaction_name OR idaction_event_category OR idaction_event_action in log_link_visit_action depend on the type of the action: log_action.type=1 ~ 16:**
 **refer: https://developer.piwik.org/guides/persistence-and-the-mysql-backend**
