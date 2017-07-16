@@ -23,6 +23,7 @@ plugins/CoreHome/Tracker/VisitorRequestProcessor:: processRequestParams
 
 **=> core/Tracker/Settings::getConfigId**
 
+**Archive calculation for Unique Visitor**
 LogAggregator: queryVisitsByDimension -> getVisitsMetricFields
 =>  
 Metrics::INDEX_NB_UNIQ_VISITORS               => "count(distinct " . self::LOG_VISIT_TABLE . ".idvisitor)",
