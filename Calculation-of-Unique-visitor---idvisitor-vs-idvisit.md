@@ -9,9 +9,6 @@ Core/Tracker/Visit::setNewVisitorInformation -> set a config_id for visitor to i
 $configId = $this->request->getMetadata('CoreHome', 'visitorId'); 
 
 plugins/CoreHome/Tracker/VisitorRequestProcessor:: processRequestParams
-
-**=> core/Tracker/Settings::getConfigId**
-
 `// visitor recognition`
         `$visitorId = $this->userSettings->getConfigId($request, $ip);`
         `$request->setMetadata('CoreHome', 'visitorId', $visitorId);`
@@ -23,6 +20,14 @@ plugins/CoreHome/Tracker/VisitorRequestProcessor:: processRequestParams
         `$request->setMetadata('CoreHome', 'isNewVisit', $isNewVisit);`
 
         `return false;`
+
+**=> core/Tracker/Settings::getConfigId**
+
+LogAggregator: queryVisitsByDimension -> getVisitsMetricFields
+=>  Metrics::INDEX_NB_UNIQ_VISITORS               => "count(distinct " . self::LOG_VISIT_TABLE . ".idvisitor)",
+            Metrics::INDEX_NB_UNIQ_FINGERPRINTS           => "count(distinct " . self::LOG_VISIT_TABLE . ".config_id)", 
+
+
 
 https://piwik.org/faq/general/faq_21418/
 https://piwik.org/docs/user-id/#about-user-id
