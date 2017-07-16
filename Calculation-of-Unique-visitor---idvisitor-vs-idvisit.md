@@ -33,7 +33,7 @@ Metrics::INDEX_NB_UNIQ_FINGERPRINTS           => "count(distinct " . self::LOG_V
 
 Some query result
 
-`
+```
 MariaDB [pw5]> select count(*) from piwik_log_visit;
 +----------+
 | count(*) |
@@ -58,7 +58,7 @@ MariaDB [pw5]> select count(distinct(config_id)) from piwik_log_visit;
 1 row in set (0.06 sec)
 
 MariaDB [pw5]>
-`
+```
 
 
 https://piwik.org/faq/general/faq_21418/
