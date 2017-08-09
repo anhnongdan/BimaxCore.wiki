@@ -36,3 +36,18 @@ core/DataAccess/ArchiveWriter
         'ts_archived',
         'name',
         'value');
+
+
+When re-calculate archive of a period (usually day in Bimax), a new temporary_done (3) entry is added in to numeric table and the old record is not delete.
+
+Below is standard Piwik:
+
+`MariaDB [pw3]> select * from piwik_archive_numeric_2017_08 where date1='2017-08-09' and period=1 and name like "%done%" limit 200;`
+`+-----------+------+--------+------------+------------+--------+---------------------+-------+`
+`| idarchive | name | idsite | date1      | date2      | period | ts_archived         | value |`
+`+-----------+------+--------+------------+------------+--------+---------------------+-------+`
+`|     21333 | done |      3 | 2017-08-09 | 2017-08-09 |      1 | 2017-08-09 04:00:30 |     3 |`
+`|     21334 | done |      3 | 2017-08-09 | 2017-08-09 |      1 | 2017-08-09 05:42:12 |     3 |`
+`+-----------+------+--------+------------+------------+--------+---------------------+-------+`
+`2 rows in set (0.01 sec)`
+
