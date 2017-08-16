@@ -9,4 +9,33 @@ show all params that Piwik Tracker uses to process a Tracking Request.
 -core/Tracker/TableLogAction::guessActionTypeFromSegment($segmentName)  
  => It assumes the keywords are included in the request URL.  
 
+***
+++ Take a look at Logs import summary:  
+
+`Logs import summary`
+`-------------------`
+
+    `10400 requests imported successfully`
+    `0 requests were downloads`
+    `0 requests ignored:`
+        `0 HTTP errors`
+        `0 HTTP redirects`
+        `0 invalid log lines`
+        `0 requests did not match any known site`
+        `0 requests did not match any --hostname`
+        `0 requests done by bots, search engines...`
+        `0 requests to static resources (css, js, images, ico, ttf...)`
+        `0 requests to file downloads did not match any --download-extensions`
+
+`Website import summary`
+`----------------------`
+
+    `10400 requests imported to 1 sites`
+        `1 sites already existed`
+        `0 sites were created:`
+
+    `0 distinct hostnames did not match any existing site:`
+
+
+
 
