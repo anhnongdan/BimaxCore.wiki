@@ -1,4 +1,7 @@
 @Refer: A_2.2_5_TrackingProcess_CallFlow.xlsx
+https://piwik.org/faq/new-to-piwik/faq_47/ 
+https://forum.piwik.org/t/no-tracking-of-downloads-in-3-0/22403
+
 
 + It's scope of core/Tracker: 
 
