@@ -12,6 +12,8 @@ show all params that Piwik Tracker uses to process a Tracking Request.
 ***  
 ++ About import_logs.py:  
 #1932: check_static  
+static needs --enable-static option to works
+
 #1942: check_download  
 => With default value on #60 and #64 lines: 
 ```
